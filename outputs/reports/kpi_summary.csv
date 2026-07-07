@@ -1,0 +1,24 @@
+KPI,Value
+Total_Revenue,1099197.1823799664
+Total_Orders,10000.0
+Avg_Order_Value,109.91971823799663
+Total_Units_Sold,50065.0
+Total_Profit,197469.4970438375
+Profit_Margin_Pct,17.964883845160458
+Total_Customers,1986.0
+Revenue_Per_Customer,553.4729015004866
+Avg_Orders_Per_Customer,5.0352467270896275
+Repeat_Customers,1912.0
+Repeat_Customer_Rate,96.27391742195368
+Total_SKUs,499.0
+Avg_Items_Per_Order,5.0065
+Total_Categories,4.0
+Churn_Rate,10.876132930513595
+Retention_Rate,89.12386706948641
+Analysis_Days,416.0
+Avg_Daily_Revenue,2642.3009191826113
+Avg_Daily_Orders,24.03846153846154
+Low Engagement / At Risk_Customers,1061.0
+Low Engagement / At Risk_Share_%,53.423967774420944
+Core Revenue Drivers_Customers,925.0
+Core Revenue Drivers_Share_%,46.576032225579056

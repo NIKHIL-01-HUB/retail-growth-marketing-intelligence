@@ -1,0 +1,9 @@
+matplotlib
+numpy
+pandas 
+seaborn
+scipy
+plotly
+sklearn
+mlxtend
+jupyter
